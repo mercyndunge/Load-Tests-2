@@ -1,0 +1,14 @@
+[2024-04-24 13:42:28,496] DESKTOP-60SSJQN/INFO/locust.main: Starting web interface at http://localhost:8089 (accepting connections from all network interfaces)
+[2024-04-24 13:42:28,514] DESKTOP-60SSJQN/INFO/locust.main: Starting Locust 2.24.1
+[2024-04-24 13:43:15,642] DESKTOP-60SSJQN/INFO/locust.runners: Ramping to 10 users at a rate of 1.00 per second
+[2024-04-24 13:43:25,320] DESKTOP-60SSJQN/INFO/locust.runners: All users spawned: {"MyUserClass": 10} (10 total users)
+[2024-04-24 13:45:07,001] DESKTOP-60SSJQN/INFO/locust.runners: Ramping to 30 users at a rate of 2.00 per second
+[2024-04-24 13:45:21,115] DESKTOP-60SSJQN/INFO/locust.runners: All users spawned: {"MyUserClass": 30} (30 total users)
+[2024-04-24 13:48:00,483] DESKTOP-60SSJQN/INFO/locust.runners: Ramping to 60 users at a rate of 1.00 per second
+[2024-04-24 13:49:00,006] DESKTOP-60SSJQN/INFO/locust.runners: All users spawned: {"MyUserClass": 60} (60 total users)
+[2024-04-24 13:52:02,425] DESKTOP-60SSJQN/INFO/locust.main: Shutting down (exit code 0)
+[2024-04-24 13:52:05,547] DESKTOP-60SSJQN/INFO/locust.main: Starting web interface at http://localhost:8089 (accepting connections from all network interfaces)
+[2024-04-24 13:52:05,566] DESKTOP-60SSJQN/INFO/locust.main: Starting Locust 2.24.1
+[2024-04-24 13:52:35,812] DESKTOP-60SSJQN/INFO/locust.runners: Ramping to 60 users at a rate of 1.00 per second
+[2024-04-24 13:53:35,193] DESKTOP-60SSJQN/INFO/locust.runners: All users spawned: {"MyUserClass": 60} (60 total users)
+[2024-04-24 15:19:42,781] DESKTOP-60SSJQN/INFO/locust.main: Shutting down (exit code 0)
